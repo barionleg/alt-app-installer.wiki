@@ -16,11 +16,27 @@
 
 When you been on App page look uPp on Select Button of self Programm and click on it
 
-<img width="697" height="380" alt="image" src="https://github.com/user-attachments/assets/824ac773-924c-43d8-ac15-4e0f11f07957" />
-
-6)
-
 <img width="695" height="374" alt="image" src="https://github.com/user-attachments/assets/c554565e-0678-4734-953d-755697fafa76" />
+
+6) Will run installing Process
+
+<img width="891" height="643" alt="image" src="https://github.com/user-attachments/assets/c01c64ae-5242-4c1b-aadf-da4082ab1968" />
+
+7) if error occoured look in start menu if programm installed
+
+<img width="468" height="484" alt="image" src="https://github.com/user-attachments/assets/f5dccb57-9147-4609-ace8-d0eac76b5aae" />
+
+8) or you can follow adwise to Alt_APp_Installer Settings
+
+<img width="881" height="621" alt="image" src="https://github.com/user-attachments/assets/29c29a70-f80c-4cf6-9adf-d651aba07ccf" />
+
+9)  Mark All Filters radiobutton (in red circle) and int will mark Ignore Versioon (in green circle) automatiskt.
+
+<img width="445" height="319" alt="image" src="https://github.com/user-attachments/assets/52edfa01-87ce-4e25-be43-840ae1736854" />
+
+
+10) Reinstall Enjoy (even if same errore arrive)
+
 
 
 
