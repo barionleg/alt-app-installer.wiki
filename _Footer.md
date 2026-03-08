@@ -1,6 +1,6 @@
 # BEST from BARIONLEG
 
-(if you see some unknown Ab© Alphabeth, it could be on of next lang by land DBA℞g [ДВАРп ⚙ техн²øЛიгØЯR]: ₾'Georgien HögbÆ℞gs HAgel Winstitutes Setkva && Sitkva enad); ₽_RussiAИ Physic Chemie Pycckuü = Русский, $_₽RussIAN (CÅLЯRSCA Deutsch), ÅnДströmm (*SVÄLBÅRg_ITALIC*) or *Ångströmm* NORDICS.
+(if you see some unknown Ab© Alphabeth, it could be on of next lang by land DBA℞g [ДВАРп ⚙ техн²øЛიгØЯR]: ₾'Georgien HögbÆ℞gs HAgel Winstitutes Setkva && Sitkva enad ქარრთული); ₽_RussiAИ Physic Chemie Pycckuü = Русский, $_₽RussIAN (CÅLЯRSCA Deutsch), ÅnДströmm (*SVÄLBÅRg_ITALIC*) or *Ångströmm* NORDICS.
 
 [Welcome to the π ☧ 3.142857142857143 wiki!](https://github.com/barionleg/3.142857142857143/wiki/Home)
 
