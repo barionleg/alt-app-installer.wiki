@@ -37,7 +37,10 @@ When you been on App page look uPp on Select Button of self Programm and click o
 
 10) Reinstall Enjoy (even if same errore arrive)
 
+<img width="886" height="631" alt="image" src="https://github.com/user-attachments/assets/84f0331e-82e0-4cda-ba94-c87c0bbd6a33" />
 
+
+Annotation: barionleg on fork 775 star 58
 
 
 What's Changed
